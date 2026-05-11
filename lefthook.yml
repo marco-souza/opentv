@@ -1,0 +1,35 @@
+# EXAMPLE USAGE:
+#
+#   Refer for explanation to following link:
+#   https://lefthook.dev/configuration/
+#
+pre-push:
+  parallel: true
+  jobs:
+    - name: packages audit
+      tags:
+        - security
+      run: bun audit
+
+    - name: ensure tests are hapy
+      tags:
+        - quality
+        - security
+      run: bun run test
+
+    - name: ensure linter is happy
+      tags:
+        - quality
+      run: bun run lint
+
+pre-commit:
+  parallel: true
+  jobs:
+    - name: ensure tests are passing
+      tags:
+        - quality
+        - security
+      run: bunx @biomejs/biome check --write {staged_files}
+      glob: "*.{js,ts,jsx,tsx,astro,json,css}"
+      stage_fixed: true
+

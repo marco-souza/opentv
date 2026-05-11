@@ -1,0 +1,16 @@
+---
+const appTitle = "OpenTV";
+const description = `OpenTV is an open-source project that provides a platform for streaming and sharing video content. It offers a user-friendly interface and a wide range of features, making it easy for users to discover, watch, and share their favorite videos. With OpenTV, you can create your own personalized video library, connect with friends, and explore a vast collection of content from around the world. Whether you're looking for entertainment, education, or inspiration, OpenTV has something for everyone. Join the OpenTV community today and start enjoying the best in video streaming!`;
+
+const { title = appTitle } = Astro.props;
+---
+<meta charset="utf-8" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" href="/favicon.ico" />
+<meta name="viewport" content="width=device-width" />
+<meta name="generator" content={Astro.generator} />
+
+<title>{title}</title>
+
+<meta name="description" content={description} />
+
