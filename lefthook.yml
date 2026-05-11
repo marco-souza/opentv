@@ -15,7 +15,7 @@ pre-push:
       tags:
         - quality
         - security
-      run: bun run test
+      run: CI=true bun run test
 
     - name: ensure linter is happy
       tags:
