@@ -10,6 +10,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
+    "test": "vitest",
     "postinstall": "lefthook install",
     "lint": "biome lint --write .",
     "format": "bunx @biomejs/biome check --write ."
@@ -21,5 +22,11 @@
     "daisyui": "^5.5.19",
     "lefthook": "^2.1.6",
     "tailwindcss": "^4.3.0"
+  },
+  "devDependencies": {
+    "@astrojs/ts-plugin": "^1.10.7",
+    "@vitest/ui": "^4.1.6",
+    "happy-dom": "^20.9.0",
+    "vitest": "^4.1.6"
   }
 }

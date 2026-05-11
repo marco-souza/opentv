@@ -11,7 +11,7 @@ pre-push:
         - security
       run: bun audit
 
-    - name: ensure tests are hapy
+    - name: ensure tests are happy
       tags:
         - quality
         - security
